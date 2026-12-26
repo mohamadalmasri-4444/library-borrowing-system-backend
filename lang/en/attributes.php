@@ -1,0 +1,32 @@
+<?php
+
+// Friendly field names used inside validation messages (see ApiFormRequest::attributes()).
+return [
+    'name' => 'name',
+    'phone' => 'phone number',
+    'password' => 'password',
+    'password_confirmation' => 'password confirmation',
+    'current_password' => 'current password',
+    'device_name' => 'device name',
+    'preferred_language' => 'preferred language',
+    'search' => 'search term',
+    'category_id' => 'category',
+    'author' => 'author',
+    'book_id' => 'book',
+    'status' => 'status',
+    'scope' => 'type',
+    'from' => 'from date',
+    'to' => 'to date',
+    'user_id' => 'user',
+    'available' => 'available only',
+    'sort' => 'sort order',
+    'page' => 'page',
+    'per_page' => 'items per page',
+    'delivery_address' => 'delivery address',
+    'location_details' => 'location details',
+    'payment_method' => 'payment method',
+    'payment_note' => 'payment note',
+    'items' => 'books',
+    'items.*.book_id' => 'book',
+    'items.*.expected_return_date' => 'return date',
+];

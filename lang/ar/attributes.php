@@ -1,0 +1,32 @@
+<?php
+
+// Friendly field names used inside validation messages (see ApiFormRequest::attributes()).
+return [
+    'name' => 'الاسم',
+    'phone' => 'رقم الموبايل',
+    'password' => 'كلمة المرور',
+    'password_confirmation' => 'تأكيد كلمة المرور',
+    'current_password' => 'كلمة المرور الحالية',
+    'device_name' => 'اسم الجهاز',
+    'preferred_language' => 'اللغة المفضلة',
+    'search' => 'كلمة البحث',
+    'category_id' => 'التصنيف',
+    'author' => 'المؤلف',
+    'book_id' => 'الكتاب',
+    'status' => 'الحالة',
+    'scope' => 'النوع',
+    'from' => 'من تاريخ',
+    'to' => 'إلى تاريخ',
+    'user_id' => 'المستخدم',
+    'available' => 'المتوفر فقط',
+    'sort' => 'الترتيب',
+    'page' => 'رقم الصفحة',
+    'per_page' => 'عدد العناصر في الصفحة',
+    'delivery_address' => 'عنوان التوصيل',
+    'location_details' => 'تفاصيل الموقع',
+    'payment_method' => 'طريقة الدفع',
+    'payment_note' => 'ملاحظة الدفع',
+    'items' => 'الكتب',
+    'items.*.book_id' => 'الكتاب',
+    'items.*.expected_return_date' => 'موعد الإرجاع',
+];
